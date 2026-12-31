@@ -1,27 +1,27 @@
 {
   "schema": 2,
-  "savedAt": "2026-09-16T05:04:03.490Z",
+  "savedAt": "2026-12-31T07:49:57.541Z",
   "totals": {
     "dailyChallengesPlayed": 15,
     "weeklyChallengesPlayed": 10,
-    "treesBulldozed": 409,
-    "totalScore": 298335,
-    "concretePlaced": 34871,
-    "bridges": 691,
+    "treesBulldozed": 420,
+    "totalScore": 311890,
+    "concretePlaced": 35970,
+    "bridges": 726,
     "tunnels": 187,
-    "motorways": 610,
-    "trafficLights": 134,
-    "roundabouts": 293,
-    "concreteDeleted": 56522,
-    "endlessMilestones": 170,
-    "playTime": 313521,
+    "motorways": 640,
+    "trafficLights": 139,
+    "roundabouts": 305,
+    "concreteDeleted": 58562,
+    "endlessMilestones": 194,
+    "playTime": 327993,
     "bestScore": 79130,
-    "citiesPlayed": 26,
-    "cityModesPlayed": 62
+    "citiesPlayed": 27,
+    "cityModesPlayed": 64
   },
   "achievements": {
-    "complete": 187,
-    "total": 187,
+    "complete": 196,
+    "total": 196,
     "incomplete": []
   },
   "cities": [
@@ -130,10 +130,10 @@
       "best": 3163,
       "bestDays": 1960,
       "bestAverage": 0,
-      "totalTrips": 13084,
+      "totalTrips": 14524,
       "longestDays": 1960,
-      "totalDays": 9232,
-      "playTime": 9232
+      "totalDays": 10714,
+      "playTime": 10714
     },
     {
       "city": "ChiangMai",
@@ -145,6 +145,17 @@
       "longestDays": 1486,
       "totalDays": 1486,
       "playTime": 1486
+    },
+    {
+      "city": "ChiangMai",
+      "mode": "Endless",
+      "best": 29356,
+      "bestDays": 6179,
+      "bestAverage": 0,
+      "totalTrips": 27916,
+      "longestDays": 6179,
+      "totalDays": 4697,
+      "playTime": 4697
     },
     {
       "city": "Copenhagen",
@@ -196,10 +207,10 @@
       "best": 6062,
       "bestDays": 2569,
       "bestAverage": 0,
-      "totalTrips": 13583,
+      "totalTrips": 15286,
       "longestDays": 2569,
-      "totalDays": 9985,
-      "playTime": 9985
+      "totalDays": 11325,
+      "playTime": 11325
     },
     {
       "city": "Dubai",
@@ -554,7 +565,7 @@
       "playTime": 1545
     },
     {
-      "city": "Singapore",
+      "city": "Rome",
       "mode": "Normal",
       "best": 0,
       "bestDays": 0,
@@ -563,6 +574,17 @@
       "longestDays": 0,
       "totalDays": 0,
       "playTime": 0
+    },
+    {
+      "city": "Singapore",
+      "mode": "Normal",
+      "best": 5547,
+      "bestDays": 2971,
+      "bestAverage": 0,
+      "totalTrips": 9436,
+      "longestDays": 2971,
+      "totalDays": 5560,
+      "playTime": 5560
     },
     {
       "city": "Tokyo",
@@ -625,10 +647,10 @@
       "best": 4085,
       "bestDays": 2753,
       "bestAverage": 0,
-      "totalTrips": 11593,
+      "totalTrips": 12569,
       "longestDays": 2753,
-      "totalDays": 9030,
-      "playTime": 9030
+      "totalDays": 10423,
+      "playTime": 10423
     },
     {
       "city": "Warsaw",
@@ -767,7 +789,7 @@
         "city": "ChiangMai",
         "mode": 0,
         "index": 1,
-        "best": null
+        "best": 1440
       },
       {
         "city": "Copenhagen",
@@ -785,7 +807,7 @@
         "city": "Dubai",
         "mode": 0,
         "index": 0,
-        "best": null
+        "best": 1703
       },
       {
         "city": "Dubai",
@@ -932,6 +954,12 @@
         "best": 1964
       },
       {
+        "city": "Singapore",
+        "mode": 0,
+        "index": 0,
+        "best": 3889
+      },
+      {
         "city": "Tokyo",
         "mode": 0,
         "index": 0,
@@ -965,7 +993,7 @@
         "city": "Warsaw",
         "mode": 0,
         "index": 1,
-        "best": null
+        "best": 976
       },
       {
         "city": "Wellington",
@@ -989,11 +1017,11 @@
     "current": {
       "daily": {
         "score": null,
-        "expiry": 1789603200
+        "expiry": 1798761600
       },
       "weekly": {
         "score": null,
-        "expiry": 1789948800
+        "expiry": 1799020800
       }
     }
   }
